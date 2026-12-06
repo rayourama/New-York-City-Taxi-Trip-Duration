@@ -16,3 +16,4 @@ env/
 # System and logs
 *.log
 .DS_Store
+backup_original
